@@ -1,0 +1,10 @@
+{
+  "images": 11,
+  "with_marker": 10,
+  "accepted": 6,
+  "median_horiz_err_deg": 1.1,
+  "median_vert_err_deg": 0.235,
+  "max_err_deg": 5.38,
+  "accept_threshold_deg": 1.5,
+  "median_corner_jitter_pct": 2.34
+}
